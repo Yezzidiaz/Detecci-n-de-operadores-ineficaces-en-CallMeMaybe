@@ -1,30 +1,33 @@
-# 📊 Optimización de gastos de marketing — Y.Afisha
+# 📞 Detección de Operadores Ineficaces — CallMeMaybe
 
-## 👋 Descripción del proyecto
+## 👋 Descripción del Proyecto
 
-🎯 Objetivo general:
-Optimizar los gastos de marketing de Y.Afisha mediante el análisis de datos de usuarios, pedidos y costos publicitarios, con el fin de identificar las fuentes de adquisición más rentables y mejorar las decisiones de inversión.
+🎯 **Objetivo:**  
+Identificar operadores ineficaces en el servicio de atención telefónica de **CallMeMaybe** mediante análisis exploratorio, métricas de desempeño y pruebas estadísticas para mejorar la eficiencia operativa y la experiencia del cliente.
 
-Este proyecto analiza:
+Este proyecto analiza más de **53,000 registros de llamadas** y evalúa el desempeño de **1,092 operadores** entre agosto y noviembre de 2019, usando métricas cuantificables como:
 
-✅ Comportamiento de usuarios
-✅ Desempeño por fuente de marketing
-✅ Métricas financieras clave
-✅ Estrategias de optimización de presupuesto
+- 📉 Tasa de llamadas perdidas  
+- ⏱️ Tiempo promedio de espera  
+- 📞 Actividad saliente  
+- 📊 Ranking de ineficacia  
+- 📈 Pruebas estadísticas
 
-## 🛠️ Herramientas utilizadas
+## 🛠️ Herramientas Utilizadas
 
-💻 Tecnologías y técnicas aplicadas:
-🐍 Python
-📊 Pandas
-🧮 NumPy
-📈 Matplotlib
-🎨 Seaborn
-🧹 Limpieza de datos
-🔄 Transformación de datos
-📉 Análisis de cohortes
-📌 Visualización de datos
-📂 Jupyter Notebook
+🔧 Tecnologías y librerías:
+
+- 🐍 Python  
+- 📊 Pandas  
+- 🔢 NumPy  
+- 📉 Matplotlib  
+- 📐 Scikit-learn  
+- 📊 SciPy  
+- 📒 Jupyter Notebook  
+- 🧹 Limpieza de datos  
+- 📈 Análisis exploratorio de datos (EDA)  
+- 📊 Métricas de desempeño  
+- 🧠 Pruebas de hipótesis estadísticas
 
 ## ❓ Preguntas que responde el proyecto
 
@@ -41,6 +44,16 @@ Este proyecto analiza:
 💵 ¿Cuál es el CAC por fuente?
 📈 ¿Cuál es el LTV de cada cohorte?
 📊 ¿Qué tan efectivo es cada canal según su ROMI?
+
+## 📂 Dataset
+
+Se trabajó con dos archivos:
+
+### telecom_dataset_new.csv
+Registros de llamadas.
+
+### telecom_clients.csv
+Información de clientes y planes tarifarios.
 
 ## 🔍 Metodología aplicada
 
