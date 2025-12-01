@@ -1,6 +1,6 @@
-#📊 Optimización de gastos de marketing — Y.Afisha
+# 📊 Optimización de gastos de marketing — Y.Afisha
 
-##👋 Descripción del proyecto
+## 👋 Descripción del proyecto
 
 🎯 Objetivo general:
 Optimizar los gastos de marketing de Y.Afisha mediante el análisis de datos de usuarios, pedidos y costos publicitarios, con el fin de identificar las fuentes de adquisición más rentables y mejorar las decisiones de inversión.
@@ -12,7 +12,7 @@ Este proyecto analiza:
 ✅ Métricas financieras clave
 ✅ Estrategias de optimización de presupuesto
 
-##🛠️ Herramientas utilizadas
+## 🛠️ Herramientas utilizadas
 
 💻 Tecnologías y técnicas aplicadas:
 🐍 Python
@@ -26,7 +26,7 @@ Este proyecto analiza:
 📌 Visualización de datos
 📂 Jupyter Notebook
 
-##❓ Preguntas que responde el proyecto
+## ❓ Preguntas que responde el proyecto
 
 📍 Análisis de usuarios
 👥 ¿Cuántos usuarios activos diarios, semanales y mensuales existen (DAU / WAU / MAU)?
@@ -42,7 +42,7 @@ Este proyecto analiza:
 📈 ¿Cuál es el LTV de cada cohorte?
 📊 ¿Qué tan efectivo es cada canal según su ROMI?
 
-##🔍 Metodología aplicada
+## 🔍 Metodología aplicada
 
 🧹 1. Preprocesamiento de datos
 
@@ -76,7 +76,7 @@ Este proyecto analiza:
 ✔ Heatmaps de cohortes
 ✔ Tablas de métricas clave
 
-##✅ Principales conclusiones 
+## ✅ Principales conclusiones 
 
 📌 Comportamiento del usuario
 
@@ -91,7 +91,7 @@ Este proyecto analiza:
 🎯 La fuente 1 genera alto volumen con bajo costo.
 📉 Las fuentes 7, 9 y 10 tienen bajo desempeño financiero.
 
-##🚀 Recomendaciones estratégicas
+## 🚀 Recomendaciones estratégicas
 
 ✅ Aumentar inversión en la fuente 1
 🚫 Detener campañas de las fuentes 7, 9 y 10
@@ -100,7 +100,7 @@ Este proyecto analiza:
 📢 Probar mensajes con A/B Testing
 🎯 Enfocar recursos en cohortes con mayor retorno
 
-##📁 Diccionario de datos
+## 📁 Diccionario de datos
 
 📋 Tabla visits
 🆔 uid: ID del usuario
@@ -116,7 +116,7 @@ Este proyecto analiza:
 🎯 Optimización con testing estadístico
 🤖 Automatización de reportes
 
-✨ Autor
+## ✨ Autor
 
 👩‍💻 Yessid Diaz
 📧 yezzidiaz.95@gmail.com
